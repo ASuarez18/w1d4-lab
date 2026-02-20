@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fbfcee;
+  font-family: 'Trebuchet MS', sans-serif
+}
+
+
+/* ! Header */
+#page-title {
+  text-align: center;
+  color: #6b5555;
+  padding: 20px 0;
+}
+
+#header-description {
+  text-align: center;
+  color: #6b5555;
+  font-size: 1.2em;
+  padding: 0 20px 0px 20px;
+}
+
+hr {
+  border: none;
+  border-top: 3px solid #6b5555;
+  margin: 20px 0;
+}
+
+h2 {
+  color: #6b5555;
+}
+
+h3 {
+  color: #6b5555;
+}
+
+p {
+  color: #654343;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* ! Main content */
+main {
+  padding: 20px;
+}
+

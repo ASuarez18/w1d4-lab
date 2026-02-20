@@ -1,0 +1,36 @@
+- [ ] PAGES
+  - [ ] index (landing page)
+  - [ ] about
+  - [ ] *
+  - [ ] *
+  - [ ] *
+- [ ] HTML ELEMENTS
+  - [x] PAGES
+    - [x] header
+    - [x] nav (navbar)
+    - [x] main
+    - [x] section
+    - [x] footer
+    - [x] relative links
+    - [x] indicate the current page with css (navbar)
+  - [ ] ALL
+    - [x] Heading Hierachy (h1 per page )
+    - [x] p
+    - [x] nav list ul > li > a
+    - [x] content list (ul ol)
+    - [x] table
+      - [x] caption
+      - [x] thead
+      - [x] tbody
+      - [x] th
+      - [x] td
+    - [x] q or blockquote
+    - [x] img (alt)
+- [ ] CSS
+  - [x] class selectors
+  - [x] id selectors
+  - [x] combinator selectors
+  - [x] pseudo classes
+  - [x] multiple color formats
+  - [x] basic table styling
+- [x] No flex or grid

@@ -1,0 +1,52 @@
+#contact-page {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+section + section {
+    margin-top: 40px;
+}
+
+#contact-info ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#contact-info li {
+    padding: 10px 0;
+    border-bottom: 1px dashed #917979;
+}
+
+#message-section input[type="text"],
+#message-section input[type="email"] {
+  padding: 10px;
+  margin: 10px 0;
+  border: 2px solid #ccc;
+  background-color: transparent;
+  border-radius: 5px;
+}
+
+#message-section textarea {
+  padding: 10px;
+  margin: 10px 0;
+  border: 2px solid #ccc;
+  background-color: transparent;
+  border-radius: 5px;
+  resize: vertical;
+}
+
+#message-section button {
+    background-color: #6b5555;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#message-section button:hover {
+    background-color: #d1a4a4;
+    color: black;
+    font-weight: bold;
+}
